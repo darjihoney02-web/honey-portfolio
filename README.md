@@ -1,38 +1,88 @@
-# Honey Darji — Personal Developer Portfolio (v2 Editorial Redesign)
+# Honey Darji — Personal Developer Portfolio
 
-A lightweight, responsive, single-page developer portfolio built with **vanilla HTML5, CSS3, and JavaScript** — zero frameworks, zero build step, zero unnecessary dependencies.
+<p align="center">
+  <a href="https://darjihoney02-web.github.io/honey-portfolio/">
+    <img src="https://img.shields.io/badge/🌐_VISIT_LIVE_PORTFOLIO-Open_Website-253d98?style=for-the-badge" alt="Visit Live Portfolio" />
+  </a>
+</p>
 
-## Design Direction
+<p align="center">
+  **BCA Student · Web Developer · AI Explorer**
+  <br />
+  Building. Learning. Exploring.
+</p>
 
-Inspired by the visual craft and editorial architecture of modern software-engineering studios (benchmarked against Alian Software's layout quality — with 100% original branding, copy, visuals, and code):
+---
 
-- **Light editorial default canvas** (`#f2f5fd` / `#ffffff`) with an optional **Dark mode toggle** (`#0b0f1f`).
-- **Royal Indigo (`#253d98`) + Coral (`#ff5a5f`)** color system punctuated by dramatic **inset deep-indigo rounded showcase bands**.
-- **Floating frosted-glass sticky pill navigation** + scroll progress rail.
-- **Hero quick-explore search bar** (honest client-side deterministic lookup).
-- **Interactive tabbed focus workbench** (5 focus tracks).
-- **Dual-row infinite stack marquee** with accessible Pause/Play control and Full Grid view toggle (zero fake percentages).
-- **Sticky-stacking alternating case studies** with interactive client-side UI previews and a native `<dialog>` details modal.
-- **Horizontal 4-stage journey arc** anchored strictly at `2025`.
-- **Asymmetric 12-column bento grid** highlighting confirmed academics (`8.64`, `9.09`, `2nd Rank`), Nirman Club **Member**, and categorized participation.
+## About
 
-## Structure
+Welcome to my personal developer portfolio!
 
-```text
-e:\PORTFOLIO\
-├── index.html          # Semantic HTML5 markup & accessible dialogs
-├── css\styles.css      # Editorial design tokens, bands, sticky cards, responsive layouts
-├── js\data.js          # Verified portfolio data (zero fabricated claims)
-├── js\main.js          # Theme, ask bar, workbench tabs, marquee, sims, filters, modal, mailto
-├── assets\favicon.svg  # Custom HD monogram favicon (indigo + coral)
-└── README.md           # Project overview & local instructions
-```
+I'm **Honey Darji**, a BCA student at CHARUSAT University (CMPICA), interested in web development, artificial intelligence, programming, UI/UX design and data analysis.
 
-## Running Locally
+This portfolio showcases my projects, technical interests, academic journey, experiences and ongoing learning.
 
-```powershell
-cd e:\PORTFOLIO
-py -m http.server 5500
-```
+## Live Website
 
-Open **`http://localhost:5500`** (or double-click `index.html`).
+**Explore my portfolio:**  
+[https://darjihoney02-web.github.io/honey-portfolio/](https://darjihoney02-web.github.io/honey-portfolio/)
+
+## Features
+
+- Modern, responsive portfolio design.
+- Light and dark theme support.
+- Interactive navigation and project showcases.
+- Project case studies and development journey.
+- Technical interests and skills presentation.
+- Contact links for email, GitHub and LinkedIn.
+
+## Tech Stack
+
+- **HTML5** — Website structure.
+- **CSS3** — Styling, layouts, animations and responsive design.
+- **JavaScript** — Interactions and dynamic functionality.
+- **Git & GitHub** — Version control and hosting.
+- **GitHub Pages** — Website deployment.
+
+## Run Locally
+
+To explore the project on your local machine:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/darjihoney02-web/honey-portfolio.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd honey-portfolio
+   ```
+
+3. Start a local server:
+
+   ```bash
+   py -m http.server 5500
+   ```
+
+4. Open your browser and visit:
+
+   ```text
+   http://localhost:5500
+   ```
+
+## Connect With Me
+
+- **Portfolio:** [Visit Website](https://darjihoney02-web.github.io/honey-portfolio/)
+- **GitHub:** [darjihoney02-web](https://github.com/darjihoney02-web)
+- **LinkedIn:** [Honey Darji](https://www.linkedin.com/in/honeydarji020211)
+- **Email:** [honeydarji02@gmail.com](mailto:honeydarji02@gmail.com)
+
+---
+
+<p align="center">
+  Designed and developed by <strong>Honey Darji</strong>
+  <br />
+  <em>Building. Learning. Exploring.</em>
+</p>
